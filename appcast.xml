@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Lavabear</title>
+        <item>
+            <title>164.0a1</title>
+            <pubDate>Thu, 17 Dec 2026 02:18:55 -0500</pubDate>
+            <sparkle:version>202612170215</sparkle:version>
+            <sparkle:shortVersionString>164.0a1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/ramijames/lavabear-releases/releases/download/v202612170215/Lavabear-164.0a1-202612170215.dmg" length="151137890" type="application/octet-stream" sparkle:edSignature="YiRBJGzgzdQ/Y4oHIaC+gA1VFLHFV6Q0H6pKDVUXGMQQVnAryWkDWEE5bMfLnlM4h8VcytdDjei3rHXwjR+hAA=="/>
+        </item>
+    </channel>
+</rss>
